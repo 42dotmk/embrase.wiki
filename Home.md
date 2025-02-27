@@ -4,4 +4,4 @@ Welcome to the embrase wiki!
 
 - In the meantime we were thinking about the architecture and consulted ChatGPT for the idea we had, here is the [[Architecture ThinkingProcess|]]
 
-## Vasilaki
+## Pozdrav do Vasilaki
